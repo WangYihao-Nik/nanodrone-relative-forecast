@@ -1,0 +1,9 @@
+numpy==2.4.6
+scipy==1.18.1
+progressbar2==4.7.1
+tqdm==4.68.3
+requests==2.34.2
+rarfile==4.5
+nonlinear_benchmarks @ https://github.com/MaartenSchoukens/nonlinear_benchmarks/archive/f9fb3883086870a27b31917ccde1f78c95d53cb2.zip
+pandas==3.1.2
+torch==2.13.0
